@@ -1,0 +1,20 @@
+# Binarios y archivos objeto compilados
+bin/
+obj/
+src/output/
+*.o
+*.out
+
+# Archivos comprimidos de entrega (make tgz)
+*.tgz
+*.tar.gz
+
+# Basura de sistemas operativos (macOS / Windows)
+__MACOSX/
+._*
+.DS_Store
+Thumbs.db
+
+# Carpetas de editores / IDEs
+.vscode/
+.idea/
