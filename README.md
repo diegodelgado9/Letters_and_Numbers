@@ -1,4 +1,4 @@
-# 🔢🔤 Countdown (Cifras y Letras)
+# 🔢🔤 Letters and Numbers (Cifras y Letras)
 
 A C++ implementation of the classic **Countdown (*Cifras y Letras*)** game, developed as a Data Structures project at the University of Granada (UGR). It consists of two independent modules: a recursive solver for the **Numbers** round and a dictionary-based optimizer for the **Letters** round using C++ STL data structures.
 
