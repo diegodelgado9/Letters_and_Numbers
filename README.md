@@ -110,6 +110,6 @@ Run the executables from the project root directory:
 
 ## ✒️ Authors
 
-- **Diego Delgado Pérez**
-- **Diego Román Sánchez**
+- **Diego Delgado Pérez** — [@diegodelgado9](https://github.com/diegodelgado9)
+- **Diego Román Sánchez** — [@diegooors33](https://github.com/diegooors33)
 - **Group:** A3 — University of Granada (UGR)
